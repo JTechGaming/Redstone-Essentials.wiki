@@ -1,5 +1,3 @@
-# Dynamic Keybinds
-
 Dynamic keybinds are keybinds configured and added by the player in runtime that can be configured to run commands at intervals, toggle between commands, and much more.
 
 
