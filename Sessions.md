@@ -3,7 +3,7 @@ An example of data stored in a session is one of your pings.
 All sessions get stored on your client in `/config/redstonecomptools/sessions.json`
 When you load a world with a session bound to it, things like selections and pings that belong to your client will be loaded in.
 
-_Note: Selections of other players that were shared in multiplayer do **not** get stored on your client, but on the client of the owning player. When you join the server, and that player is offline, you will not be able to see those selections until that player joins the server again, which will automatically share the selections again.
+_Note: Selections of other players that were shared in multiplayer do **not** get stored on your client, but on the client of the owning player. When you join the server, and that player is offline, you will not be able to see those selections until that player joins the server again, which will automatically share the selections again._
 
 In the future, support for sharing selections between sessions will be supported, but is not available as of now._
 
