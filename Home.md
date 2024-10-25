@@ -11,5 +11,4 @@ This is a really limited wiki for now, but i plan to add more in the future!
 * Force Update Axiom Tool (_see [misc](https://github.com/JTechGaming/RedstoneCompTools/wiki/Misc)_)
 * Signal Strength Giver (_see [misc](https://github.com/JTechGaming/RedstoneCompTools/wiki/Misc)_)
 * Pings (_[documented here](https://github.com/JTechGaming/RedstoneCompTools/wiki/Pings)_)
-
 * Sessions (_[documented here](https://github.com/JTechGaming/RedstoneCompTools/wiki/Sessions)_)
